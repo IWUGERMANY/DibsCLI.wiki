@@ -1,4 +1,4 @@
-Welcome to the `dibs_computing_core` wiki!
+Welcome to the `dibs_cli` wiki!
 
 ## Prerequisites
 

@@ -87,7 +87,7 @@ The following input parameters are used in the building simulation:
 ### Arguments:
 
 - `path`: Path to the file containing building data type of `str`. (Required)
-- `ermi`: type of `str`. (Optional)
+- `profile_from_norm`: type of `str`. (Optional)
 - `gains_from_group_values`: type of `str`. (Optional)
 - `usage_from_norm`: type of `str`. (Optional)
 - `weather_period`: type of `str`. (Optional)

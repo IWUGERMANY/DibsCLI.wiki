@@ -83,3 +83,16 @@ The following input parameters are used in the building simulation:
 | `heating_emission_system` | How the heat is distributed/emitted to the building | - |
 | `cooling_emission_system` | How the cooling energy is distributed/emitted to the building | - |
 | `dhw_system` | Type of hot water generator | - |
+
+### Arguments:
+
+- `path`: Path to the file containing building data type of `str`. (Required)
+- `ermi`: type of `str`. (Optional)
+- `gains_from_group_values`: type of `str`. (Optional)
+- `usage_from_norm`: type of `str`. (Optional)
+- `weather_period`: type of `str`. (Optional)
+
+### CSV File Format Requirements:
+
+- The CSV or Excel file must contain a specific number of columns.
+- The column names in the CSV or Excel file must match the attributes of the building object to be simulated.

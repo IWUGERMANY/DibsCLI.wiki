@@ -26,7 +26,7 @@ Full documentation of the structure of `dibs_computing_core` (classes, interface
 #### Usage
 To use this package `dibs_cli` read the Repository [**README.md**](https://github.com/IWUGERMANY/DibsCLI)
 
-## Description of input parameters
+## Description of input parameters (csv file)
 The following input parameters are used in the building simulation: 
 
 | Name  | Description  | Unit  |

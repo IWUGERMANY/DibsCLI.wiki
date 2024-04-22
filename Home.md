@@ -24,7 +24,7 @@ This will download and install the package `dibs_cli` and all its dependencies f
 Full documentation of the structure of `dibs_computing_core` (classes, interfaces and methodes) has been bundled in a PDF document which can be found in this repository. [Open PDF document](https://github.com/IWUGERMANY/DibsComputingCore/blob/main/src/DibsDocumentation.pdf).
 
 #### Usage
-To use this package `dibs_cli` read the Repository [**README.md**](https://github.com/IWUGERMANY/DibsCLI)
+To use this package `dibs_cli` refer to [**README.md**](https://github.com/IWUGERMANY/DibsCLI/blob/main/README.md)
 
 ## Description of input parameters (csv file)
 The following input parameters are used in the building simulation: 

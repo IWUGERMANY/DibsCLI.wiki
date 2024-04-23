@@ -96,3 +96,6 @@ The following input parameters are used in the building simulation:
 
 - The CSV or Excel file must contain a specific number of columns.
 - The column names in the CSV or Excel file must match the attributes of the building object to be simulated.
+Here is an example of a [csv file](
+[SimulationData_Breitenerhebung.csv](https://github.com/IWUGERMANY/DibsCLI/files/15077343/SimulationData_Breitenerhebung.csv)
+)

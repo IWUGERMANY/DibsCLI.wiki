@@ -43,7 +43,7 @@ The following input parameters are used in the building simulation:
 | `window_area_south` | Area of the glazed surface in contact with the outside facing south | [m2] |
 | `window_area_west` | Area of the glazed surface in contact with the outside facing west | [m2] |
 | `roof_area` | Area of the roof in contact with the outside | [m2] |
-| `net_room_area` | Area of all floor areas from usable rooms including all floor plan levels of the building (Refersto "Netto-Raumfläche" DIN 277-1:2016-01) | [m2] |
+| `net_room_area` | Area of all floor areas from usable rooms including all floor plan levels of the building (Refers to "Netto-Raumfläche" DIN 277-1:2016-01) | [m2] |
 | `energy_ref_area` | Energy reference area of the building | [m2] |
 | `base_area` | Area for the calculation of transmission heat losses to the soil. Also used to calculate the building's volume. | [m2] |
 | `gross_base_area` | Gross base area of the building gross_base_area = base_area / 0.87 (currently unused) | - |
